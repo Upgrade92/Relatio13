@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.bin binary
+*.bits -text
+*.pdf binary
+*.xz binary
+*.zip binary
+trials/*.txt -text
+src/** -text
+key/** -text
+docs/** -text
