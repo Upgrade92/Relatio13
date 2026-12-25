@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this release and the commit you used. Bitte auch den verwendeten Commit nennen."
+title: "Relatio13 — ARECIBO XIII – MAGNVM OPVS SIGNALIS"
+authors:
+  - name: "C.A.Z."
+type: software
+version: "1.0"
+repository-code: "https://github.com/Upgrade92/Relatio13"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - "SETI"
+  - "information theory"
+  - "blind decoding"
+  - "signal design"

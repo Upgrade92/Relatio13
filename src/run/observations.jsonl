@@ -1,0 +1,769 @@
+{"elapsed_ns": 58157987, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14640528, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 1307218, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13894176, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13914775, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 1173691, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 15335981, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14786719, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 13332415, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 1302989, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13693740, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14605755, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14724583, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14768934, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 15310765, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14775599, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14969139, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 14318275, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14877407, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14191139, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 24896199, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14469433, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 13726054, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 13679511, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14113116, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 1204703, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14786329, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14184558, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 15009897, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14027162, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 13343732, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 13909768, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14788497, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 14892095, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 15363649, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14800862, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14978280, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 14475452, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13524105, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14018446, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 15794403, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 13373782, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 1337923, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 15435644, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14981135, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14957244, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 1766679, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13331181, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14212118, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14816769, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 13910613, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 15647962, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 1209441, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1204204, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 16437951, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 13880280, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13657652, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 16115005, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14839236, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 16067074, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 13905077, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13991970, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 13568050, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 15110148, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14284558, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14883094, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 15566869, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 16506671, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 15625237, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14566832, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 14227754, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 19512418, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 17435459, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 15429888, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 13975669, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 14184215, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14036660, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14272073, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 16387729, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14788404, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 14123182, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 13559977, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14861947, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 17281720, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 1238918, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 15266115, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 16326651, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 15073938, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 1163728, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1553127, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 15727873, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 15320825, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 14141627, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14586981, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 1354087, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1228773, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 17505995, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 16851554, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 1250017, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 17412717, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14764682, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 1267152, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13942360, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14196131, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14337294, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 1658363, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 15758784, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 1816860, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14633649, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14940406, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 19160748, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 14315083, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14607312, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 15402140, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 25455570, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 28019047, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 26876770, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14997140, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14859529, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14384455, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 1435552, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 15710955, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13605317, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 14390513, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 13850010, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 15674581, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 1438721, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14687946, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 15043001, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14062539, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 15833636, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14205953, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 1123174, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14068188, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14312452, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 1400770, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 15788113, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 15999336, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14664541, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 1274051, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13987243, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13627839, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14124797, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 14401426, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 13761204, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 13346619, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13796530, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14017886, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 15063075, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14269717, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 15355280, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 14848332, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14771751, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14815187, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 14077989, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14473118, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14935751, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 14728008, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 13949311, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 13518782, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 1201576, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1191062, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1151954, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1344367, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1250540, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1357189, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1207483, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 16709939, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 15794108, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 14399387, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14423101, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 15831011, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14108712, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14565257, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14606847, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 15299569, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 13963316, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 13441343, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 18756867, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14326621, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 25610705, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14003123, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14843944, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 14042279, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 15790906, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 1259257, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14676713, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 1620907, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1241464, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14450270, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 16257868, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 15137232, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 1266526, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1316490, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14488779, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 14050811, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14321237, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14231254, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 14794026, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 13629047, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14096554, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13331513, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 1198829, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 17010276, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 15186475, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14349169, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13734563, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14064057, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14573428, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 13546749, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14654095, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 1178994, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14475022, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 15386398, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 15219592, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14506439, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 13873283, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 12866134, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 14823596, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14320195, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 16110854, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 13166714, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14038870, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 15502510, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 13368503, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 13554129, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 13765410, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 15447915, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14786696, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 15314631, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 1143110, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14641989, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 13543667, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 15283818, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 13955589, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 14709254, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 13377440, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14512195, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 13802384, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13530355, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 13243141, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 13415640, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14563053, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 15879855, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 15639216, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14977234, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 14314361, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 18227260, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 16112344, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 15273442, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14655606, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 15293924, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 15532966, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 25383000, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 2169527, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 24075710, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 26365295, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 27097250, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 27623742, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 24593951, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 27342851, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 28484027, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 25754497, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 24755051, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 25424680, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 27972302, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 27396848, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 24636447, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 29453024, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 2987007, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 26464011, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 26799258, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 26952900, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 27587869, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 26256133, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 25791480, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 27554320, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 26657990, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 1868608, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 26366717, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 26489383, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 26256010, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 24989387, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 26938785, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 28341065, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 27234507, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 27130442, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 25903974, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 2347970, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 28877495, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 26529239, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 28885186, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 26545388, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 2006080, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 25945619, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 25642470, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 25707466, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 26700204, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 27959023, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 26424839, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 26733376, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 26864677, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 27205557, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 26408624, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 25778983, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 2008061, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 25398923, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 27750373, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 26761071, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 25950597, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 26948872, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 28132144, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 2050404, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 25839009, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 24984145, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 2491559, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 25260337, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 25213612, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 1964339, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 28317519, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 26662172, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 2082238, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1953749, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1881680, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 27381891, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 26605936, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 25839763, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 26519042, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 25060913, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 26394629, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 33132006, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 27181277, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 27074936, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 32146283, "result": {"accepted": true, "stage": "pass", "bits": 100296, "I": {"repeats": 3, "frame_bits": 33432, "reversed": false, "inverted": false, "corrected_indices": [], "pulse_lengths": [1, 2], "pauses": [1, 2, 3, 4, 5], "ladder": [1, 2, 3, 4]}, "II": {"pulse_for_0": 1, "pulse_for_1": 2, "order": "MSB", "tallies": [0, 1, 2, 3, 4, 5, 6, 7, 8], "equality_pulses": [1, 2], "addition_pulses": [1, 2, 1], "operation": "sum", "operations_compared": 12, "fit": [[0, 0, 0], [0, 1, 1], [0, 2, 2], [0, 3, 3], [1, 0, 1], [1, 1, 2], [1, 2, 3], [1, 3, 4], [2, 0, 2], [2, 1, 3], [2, 2, 4], [2, 3, 5], [3, 0, 3], [3, 1, 4], [3, 2, 5], [3, 3, 6]], "held_out": [[0, 4, 4], [1, 4, 5], [2, 4, 6], [3, 4, 7], [4, 0, 4], [4, 1, 5], [4, 2, 6], [4, 3, 7], [4, 4, 8]]}, "III": {"pixels": 2021, "shapes": [[43, 47], [47, 43]], "tested": 32, "circle_only": 16, "with_anchors": 1, "stride": 47, "snake": false, "flip_x": false, "flip_y": false, "transpose": false, "width": 47, "height": 43, "radius": 20, "disk_points": 1257, "corner_runs": [1, 2, 3, 4], "grid": ["10000000000000000000000000000000000000000000011", "10000000000000000000000100000000000000000000000", "00000000000000000111111111111100000000000000000", "00000000000000011111111111111111000000000000000", "00000000000001111111111111111111110000000000000", "00000000000111111111111111111111111100000000000", "00000000001111111111111111111111111110000000000", "00000000011111111111111111111111111111000000000", "00000000111111111111111111111111111111100000000", "00000001111111111111111111111111111111110000000", "00000001111111111111111111111111111111110000000", "00000011111111111111111111111111111111111000000", "00000011111111111111111111111111111111111000000", "00000111111111111111111111111111111111111100000", "00000111111111111111111111111111111111111100000", "00001111111111111111111111111111111111111110000", "00001111111111111111111111111111111111111110000", "00001111111111111111111111111111111111111110000", "00001111111111111111111111111111111111111110000", "00001111111111111111111111111111111111111110000", "00001111111111111111111111111111111111111110000", "00011111111111111111111111111111111111111111000", "00001111111111111111111111111111111111111110000", "00001111111111111111111111111111111111111110000", "00001111111111111111111111111111111111111110000", "00001111111111111111111111111111111111111110000", "00001111111111111111111111111111111111111110000", "00001111111111111111111111111111111111111110000", "00000111111111111111111111111111111111111100000", "00000111111111111111111111111111111111111100000", "00000011111111111111111111111111111111111000000", "00000011111111111111111111111111111111111000000", "00000001111111111111111111111111111111110000000", "00000001111111111111111111111111111111110000000", "00000000111111111111111111111111111111100000000", "00000000011111111111111111111111111111000000000", "00000000001111111111111111111111111110000000000", "00000000000111111111111111111111111100000000000", "00000000000001111111111111111111110000000000000", "00000000000000011111111111111111000000000000000", "00000000000000000111111111111100000000000000000", "00000000000000000000000100000000000000000000000", "11100000000000000000000000000000000000000001111"]}, "IV": {"levels": [{"radius": 20, "area_square": 400, "inner": 1176, "outer": 1340, "points": 1257, "whole": 3, "remainder": 57, "ratio": "1257/400", "estimate": 3.1425}, {"radius": 40, "area_square": 1600, "inner": 4864, "outer": 5188, "points": 5025, "whole": 3, "remainder": 225, "ratio": "201/64", "estimate": 3.140625}, {"radius": 80, "area_square": 6400, "inner": 19760, "outer": 20404, "points": 20081, "whole": 3, "remainder": 881, "ratio": "20081/6400", "estimate": 3.13765625}, {"radius": 160, "area_square": 25600, "inner": 79740, "outer": 81024, "points": 80381, "whole": 3, "remainder": 3581, "ratio": "80381/25600", "estimate": 3.1398828125}, {"radius": 320, "area_square": 102400, "inner": 320376, "outer": 322940, "points": 321657, "whole": 3, "remainder": 14457, "ratio": "321657/102400", "estimate": 3.141181640625}, {"radius": 640, "area_square": 409600, "inner": 1284168, "outer": 1289292, "points": 1286729, "whole": 3, "remainder": 57929, "ratio": "1286729/409600", "estimate": 3.14142822265625}, {"radius": 1280, "area_square": 1638400, "inner": 5141980, "outer": 5152224, "points": 5147101, "whole": 3, "remainder": 231901, "ratio": "5147101/1638400", "estimate": 3.1415411376953126}, {"radius": 2560, "area_square": 6553600, "inner": 20578432, "outer": 20598916, "points": 20588673, "whole": 3, "remainder": 927873, "ratio": "20588673/6553600", "estimate": 3.141582183837891}], "fields_1_based": {"radius": 1, "area_square": 2, "inner": 3, "outer": 4}, "bounds_exact": ["160769/51200", "5149729/1638400"], "bounds": [3.14001953125, 3.1431451416015626]}, "V": {"charges": [1, 6, 7, 8, 11, 12, 15, 16, 17, 19, 20, 26, 30], "powers": [2, 2], "models_tried": 9, "training": 39, "lines": [[3, 1], [3, 2], [4, 1]], "calibrations": 2, "holdout": [2, 1], "ratio": "60783412/948355", "predicted_z": 8, "expected": "64", "relative_error": 0.0014612803222421983}, "VI": {"core": [1, 6, 7, 8, 15, 16], "extension": [11, 12, 17, 19, 20, 26, 30], "subsets": 1716, "reference": 10000, "amounts": [10000, 20000, 30000, 40000], "mean_share": "39509/40000", "columns": [{"z": 12, "mean": "31/2", "span": 3}, {"z": 6, "mean": "2030", "span": 350}, {"z": 30, "mean": "6", "span": 3}, {"z": 7, "mean": "1825/4", "span": 110}, {"z": 17, "mean": "41/2", "span": 6}, {"z": 1, "mean": "5800", "span": 500}, {"z": 16, "mean": "317/4", "span": 16}, {"z": 11, "mean": "123/4", "span": 6}, {"z": 26, "mean": "21/2", "span": 3}, {"z": 15, "mean": "211/2", "span": 10}, {"z": 19, "mean": "17", "span": 4}, {"z": 8, "mean": "5625/4", "span": 45}, {"z": 20, "mean": "45/2", "span": 8}]}, "VII": {"orders": [1, 2, 3], "graphs": [{"nodes": [1, 1], "edges": [1, 2, 1], "counts": [2, 0, 0, 0, 0, 0], "valences": [1, 1], "tree": [1, 1, 1, 1, 0]}, {"nodes": [8, 8], "edges": [1, 2, 2], "counts": [0, 0, 0, 2, 0, 0], "valences": [2, 2], "tree": [8, 1, 2, 8, 0]}, {"nodes": [7, 7], "edges": [1, 2, 3], "counts": [0, 0, 2, 0, 0, 0], "valences": [3, 3], "tree": [7, 1, 3, 7, 0]}, {"nodes": [6, 1, 1, 1, 1], "edges": [1, 2, 1, 1, 3, 1, 1, 4, 1, 1, 5, 1], "counts": [4, 1, 0, 0, 0, 0], "valences": [4, 1, 1, 1, 1], "tree": [1, 1, 1, 6, 3, 1, 1, 0, 1, 1, 0, 1, 1, 0]}, {"nodes": [6, 6, 8, 1, 1, 1, 1, 1, 1], "edges": [1, 2, 1, 2, 3, 1, 1, 4, 1, 1, 5, 1, 1, 6, 1, 2, 7, 1, 2, 8, 1, 3, 9, 1], "counts": [6, 2, 0, 1, 0, 0], "valences": [4, 4, 2, 1, 1, 1, 1, 1, 1], "tree": [1, 1, 1, 6, 3, 1, 1, 0, 1, 1, 0, 1, 6, 3, 1, 1, 0, 1, 1, 0, 1, 8, 1, 1, 1, 0]}, {"nodes": [6, 6, 8, 1, 1, 1, 1, 1, 1], "edges": [1, 3, 1, 2, 3, 1, 1, 4, 1, 1, 5, 1, 1, 6, 1, 2, 7, 1, 2, 8, 1, 2, 9, 1], "counts": [6, 2, 0, 1, 0, 0], "valences": [4, 4, 2, 1, 1, 1, 1, 1, 1], "tree": [1, 1, 1, 6, 3, 1, 1, 0, 1, 1, 0, 1, 8, 1, 1, 6, 3, 1, 1, 0, 1, 1, 0, 1, 1, 0]}], "same_counts": true, "distinct_trees": true, "valence_by_z": {"1": 1, "8": 2, "7": 3, "6": 4}}, "VIII": {"start": 5, "stop": 6, "alphabet": [1, 2, 3, 4], "triples": 64, "degeneracy": [11, 11, 11, 11, 10, 10], "outputs": [[6, 6, 4, 3, 3, 5, 5, 1], [5, 2, 4, 4, 2, 3, 1, 1, 4], [3, 1, 2, 4, 5, 3, 6, 6, 5, 4], [3, 4, 1, 3, 6, 3, 4, 5, 4, 5, 1], [5, 3, 3, 5, 3, 4, 6, 1, 3, 1, 4, 1], [3, 1, 1, 5, 5, 3, 6, 5, 4, 1, 3, 5, 1], [2, 1, 3, 5, 2, 1, 4, 2, 5, 2, 1, 2, 1, 4], [4, 2, 3, 4, 4, 3, 5, 6, 1, 6, 5, 4, 5, 2, 4]], "readings": 48}, "IX": {"boundary": [[1, 2], [2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 1]], "cycles": 2, "history": [{"time": 0, "units": 1, "stock": 8, "incoming": 0, "outgoing": 0, "copies": 1, "cells": {"1": [0, 8, 1]}}, {"time": 1, "units": 1, "stock": 16, "incoming": 11, "outgoing": 3, "copies": 1, "cells": {"1": [1, 16, 1]}}, {"time": 2, "units": 1, "stock": 16, "incoming": 4, "outgoing": 4, "copies": 2, "cells": {"1": [1, 16, 2]}}, {"time": 3, "units": 2, "stock": 16, "incoming": 5, "outgoing": 5, "copies": 2, "cells": {"2": [1, 8, 1], "3": [1, 8, 1]}}, {"time": 4, "units": 2, "stock": 32, "incoming": 22, "outgoing": 6, "copies": 2, "cells": {"2": [2, 16, 1], "3": [3, 16, 1]}}, {"time": 5, "units": 2, "stock": 32, "incoming": 7, "outgoing": 7, "copies": 4, "cells": {"2": [2, 16, 2], "3": [3, 16, 2]}}, {"time": 6, "units": 4, "stock": 32, "incoming": 8, "outgoing": 8, "copies": 4, "cells": {"4": [2, 8, 1], "5": [2, 8, 1], "6": [3, 8, 1], "7": [3, 8, 1]}}], "final_units": 4}, "numeric_tables": [[[1, 3, 1, 32, 27, 54, 81], [1, 4, 1, 5, 4, 8, 12], [1, 3, 2, 5, 27, 54, 81], [6, 3, 1, 128, 3, 6, 9], [6, 4, 1, 45, 1, 2, 3], [6, 3, 2, 20, 3, 6, 9], [7, 3, 1, 1568, 27, 54, 81], [7, 4, 1, 245, 4, 8, 12], [7, 3, 2, 245, 27, 54, 81], [8, 3, 1, 2048, 27, 54, 81], [8, 4, 1, 80, 1, 2, 3], [8, 3, 2, 320, 27, 54, 81], [11, 3, 1, 3872, 27, 54, 81], [11, 4, 1, 605, 4, 8, 12], [11, 3, 2, 605, 27, 54, 81], [12, 3, 1, 512, 3, 6, 9], [12, 4, 1, 180, 1, 2, 3], [12, 3, 2, 80, 3, 6, 9], [15, 3, 1, 800, 3, 6, 9], [15, 4, 1, 1125, 4, 8, 12], [15, 3, 2, 125, 3, 6, 9], [16, 3, 1, 8192, 27, 54, 81], [16, 4, 1, 320, 1, 2, 3], [16, 3, 2, 1280, 27, 54, 81], [17, 3, 1, 9248, 27, 54, 81], [17, 4, 1, 1445, 4, 8, 12], [17, 3, 2, 1445, 27, 54, 81], [19, 3, 1, 11552, 27, 54, 81], [19, 4, 1, 1805, 4, 8, 12], [19, 3, 2, 1805, 27, 54, 81], [20, 3, 1, 12800, 27, 54, 81], [20, 4, 1, 500, 1, 2, 3], [20, 3, 2, 2000, 27, 54, 81], [26, 3, 1, 21632, 27, 54, 81], [26, 4, 1, 845, 1, 2, 3], [26, 3, 2, 3380, 27, 54, 81], [30, 3, 1, 3200, 3, 6, 9], [30, 4, 1, 1125, 1, 2, 3], [30, 3, 2, 500, 3, 6, 9], [1, 3, 1, 121566824, 102572220, 205144440, 307716660], [1, 4, 1, 121566824, 97253670, 194507340, 291761010], [2, 1, 121566824, 1896710, 3793420, 5690130]], [[10000, 4, 6], [12, 6, 30, 7, 17, 1, 16, 11, 26, 15, 19, 8, 20], [10000, 266296, 16, 2000, 4, 400, 19, 5900, 75, 30, 9, 110, 17, 1400, 20], [20000, 579798, 28, 4400, 14, 1020, 48, 11100, 160, 62, 24, 210, 38, 2840, 56], [30000, 783951, 51, 5550, 18, 1290, 54, 18150, 219, 84, 33, 300, 45, 4140, 66], [40000, 1126336, 60, 8280, 28, 1940, 84, 22800, 356, 136, 40, 428, 68, 5700, 80], [22320, 728280, 57600, 227850, 59245, 57950, 207360, 37752, 71656, 235800, 60648, 901120, 88800], [62, 8120, 24, 1825, 82, 23200, 317, 123, 42, 422, 68, 5625, 90], [3, 350, 3, 110, 6, 500, 16, 6, 3, 10, 4, 45, 8], [0, 1, 0, 1, 0, 1, 1, 0, 0, 1, 0, 1, 0]], [[1, 1], [2, 1, 1], [3, 1, 1, 1], [1, 1], [1, 2, 1], [2, 0, 0, 0, 0, 0], [1, 1, 1, 1, 0], [8, 8], [1, 2, 2], [0, 0, 0, 2, 0, 0], [8, 1, 2, 8, 0], [7, 7], [1, 2, 3], [0, 0, 2, 0, 0, 0], [7, 1, 3, 7, 0], [6, 1, 1, 1, 1], [1, 2, 1, 1, 3, 1, 1, 4, 1, 1, 5, 1], [4, 1, 0, 0, 0, 0], [1, 1, 1, 6, 3, 1, 1, 0, 1, 1, 0, 1, 1, 0], [6, 6, 8, 1, 1, 1, 1, 1, 1], [1, 2, 1, 2, 3, 1, 1, 4, 1, 1, 5, 1, 1, 6, 1, 2, 7, 1, 2, 8, 1, 3, 9, 1], [6, 2, 0, 1, 0, 0], [1, 1, 1, 6, 3, 1, 1, 0, 1, 1, 0, 1, 6, 3, 1, 1, 0, 1, 1, 0, 1, 8, 1, 1, 1, 0], [6, 6, 8, 1, 1, 1, 1, 1, 1], [1, 3, 1, 2, 3, 1, 1, 4, 1, 1, 5, 1, 1, 6, 1, 2, 7, 1, 2, 8, 1, 2, 9, 1], [6, 2, 0, 1, 0, 0], [1, 1, 1, 6, 3, 1, 1, 0, 1, 1, 0, 1, 8, 1, 1, 6, 3, 1, 1, 0, 1, 1, 0, 1, 1, 0]], [[5, 1, 1, 1, 6, 3], [5, 1, 1, 2, 6, 3], [5, 1, 1, 3, 6, 2], [5, 1, 1, 4, 6, 5], [5, 1, 2, 1, 6, 2], [5, 1, 2, 2, 6, 4], [5, 1, 2, 3, 6, 5], [5, 1, 2, 4, 6, 1], [5, 1, 3, 1, 6, 4], [5, 1, 3, 2, 6, 2], [5, 1, 3, 3, 6, 3], [5, 1, 3, 4, 6, 2], [5, 1, 4, 1, 6, 1], [5, 1, 4, 2, 6, 6], [5, 1, 4, 3, 6, 6], [5, 1, 4, 4, 6, 1], [5, 2, 1, 1, 6, 5], [5, 2, 1, 2, 6, 1], [5, 2, 1, 3, 6, 1], [5, 2, 1, 4, 6, 4], [5, 2, 2, 1, 6, 6], [5, 2, 2, 2, 6, 1], [5, 2, 2, 3, 6, 2], [5, 2, 2, 4, 6, 6], [5, 2, 3, 1, 6, 2], [5, 2, 3, 2, 6, 3], [5, 2, 3, 3, 6, 2], [5, 2, 3, 4, 6, 2], [5, 2, 4, 1, 6, 5], [5, 2, 4, 2, 6, 5], [5, 2, 4, 3, 6, 2], [5, 2, 4, 4, 6, 1], [5, 3, 1, 1, 6, 4], [5, 3, 1, 2, 6, 5], [5, 3, 1, 3, 6, 3], [5, 3, 1, 4, 6, 4], [5, 3, 2, 1, 6, 5], [5, 3, 2, 2, 6, 6], [5, 3, 2, 3, 6, 5], [5, 3, 2, 4, 6, 5], [5, 3, 3, 1, 6, 3], [5, 3, 3, 2, 6, 6], [5, 3, 3, 3, 6, 5], [5, 3, 3, 4, 6, 2], [5, 3, 4, 1, 6, 4], [5, 3, 4, 2, 6, 4], [5, 3, 4, 3, 6, 3], [5, 3, 4, 4, 6, 4], [5, 4, 1, 1, 6, 1], [5, 4, 1, 2, 6, 1], [5, 4, 1, 3, 6, 4], [5, 4, 1, 4, 6, 6], [5, 4, 2, 1, 6, 6], [5, 4, 2, 2, 6, 3], [5, 4, 2, 3, 6, 3], [5, 4, 2, 4, 6, 1], [5, 4, 3, 1, 6, 6], [5, 4, 3, 2, 6, 3], [5, 4, 3, 3, 6, 3], [5, 4, 3, 4, 6, 4], [5, 4, 4, 1, 6, 2], [5, 4, 4, 2, 6, 4], [5, 4, 4, 3, 6, 6], [5, 4, 4, 4, 6, 1], [5, 4, 1, 4, 2, 2, 4, 4, 4, 2, 4, 3, 3, 4, 3, 2, 2, 4, 2, 3, 3, 3, 2, 1, 3, 6, 6, 6, 4, 3, 3, 5, 5, 1], [5, 1, 1, 4, 2, 3, 4, 4, 4, 2, 3, 4, 2, 1, 3, 4, 1, 3, 3, 1, 4, 1, 2, 1, 2, 4, 3, 4, 6, 5, 2, 4, 4, 2, 3, 1, 1, 4], [5, 1, 3, 3, 4, 2, 4, 2, 3, 3, 3, 1, 1, 2, 1, 1, 4, 2, 3, 4, 4, 3, 3, 2, 2, 1, 2, 3, 3, 4, 1, 6, 3, 1, 2, 4, 5, 3, 6, 6, 5, 4], [5, 1, 1, 2, 3, 4, 1, 4, 2, 4, 1, 3, 3, 1, 4, 2, 1, 1, 1, 3, 1, 1, 3, 2, 3, 4, 4, 2, 3, 2, 4, 2, 2, 2, 6, 3, 4, 1, 3, 6, 3, 4, 5, 4, 5, 1], [5, 2, 4, 2, 4, 2, 2, 4, 3, 2, 3, 2, 1, 1, 1, 1, 4, 4, 2, 4, 4, 3, 4, 1, 1, 3, 3, 1, 1, 4, 4, 3, 4, 2, 4, 4, 4, 6, 5, 3, 3, 5, 3, 4, 6, 1, 3, 1, 4, 1], [5, 1, 1, 1, 1, 4, 4, 2, 4, 4, 3, 3, 3, 3, 2, 1, 4, 2, 3, 2, 2, 4, 3, 2, 3, 3, 4, 4, 4, 4, 4, 4, 3, 2, 1, 2, 3, 4, 2, 4, 6, 3, 1, 1, 5, 5, 3, 6, 5, 4, 1, 3, 5, 1], [5, 2, 4, 3, 2, 1, 3, 3, 4, 3, 2, 4, 2, 1, 1, 3, 4, 1, 2, 3, 4, 2, 2, 3, 3, 3, 3, 3, 1, 3, 2, 4, 1, 1, 1, 3, 4, 4, 4, 4, 1, 2, 2, 6, 2, 1, 3, 5, 2, 1, 4, 2, 5, 2, 1, 2, 1, 4], [5, 3, 4, 2, 1, 1, 3, 4, 3, 3, 4, 1, 3, 1, 3, 1, 4, 3, 2, 2, 4, 2, 2, 2, 1, 1, 4, 4, 4, 2, 1, 3, 2, 4, 4, 4, 2, 2, 4, 1, 3, 3, 4, 3, 1, 1, 6, 4, 2, 3, 4, 4, 3, 5, 6, 1, 6, 5, 4, 5, 2, 4]], [[1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 1], [0, 1, 8, 0, 0], [1, 0, 8, 1, 6, 6, 4, 3, 3, 5, 5, 1], [1, 1, 16, 11, 3], [1, 1, 16, 1, 6, 6, 4, 3, 3, 5, 5, 1], [2, 1, 16, 4, 4], [1, 1, 16, 2, 6, 6, 4, 3, 3, 5, 5, 1, 6, 6, 4, 3, 3, 5, 5, 1], [3, 2, 16, 5, 5], [2, 1, 8, 1, 6, 6, 4, 3, 3, 5, 5, 1], [3, 1, 8, 1, 6, 6, 4, 3, 3, 5, 5, 1], [4, 2, 32, 22, 6], [2, 2, 16, 1, 6, 6, 4, 3, 3, 5, 5, 1], [3, 3, 16, 1, 6, 6, 4, 3, 3, 5, 5, 1], [5, 2, 32, 7, 7], [2, 2, 16, 2, 6, 6, 4, 3, 3, 5, 5, 1, 6, 6, 4, 3, 3, 5, 5, 1], [3, 3, 16, 2, 6, 6, 4, 3, 3, 5, 5, 1, 6, 6, 4, 3, 3, 5, 5, 1], [6, 4, 32, 8, 8], [4, 2, 8, 1, 6, 6, 4, 3, 3, 5, 5, 1], [5, 2, 8, 1, 6, 6, 4, 3, 3, 5, 5, 1], [6, 3, 8, 1, 6, 6, 4, 3, 3, 5, 5, 1], [7, 3, 8, 1, 6, 6, 4, 3, 3, 5, 5, 1]], [[7, 0, 0, 0, 1, 1], [6, 0, 0, 0, 1, 0], [5, 0, 0, 0, 1, 1], [4, 0, 0, 0, 1, 0], [6, 1, 0, 0, 1, 0], [5, 0, 1, 1, 0, 1], [7, 0, 1, 1, 0, 1], [4, 1, 0, 0, 1, 0], [4, 2, 0, 0, 1, 0], [6, 2, 0, 0, 1, 0], [7, 0, 2, 1, 0, 1], [5, 0, 2, 1, 0, 1], [5, 0, 3, 1, 0, 0], [4, 3, 0, 0, 1, 1], [6, 3, 0, 0, 1, 1], [7, 0, 3, 1, 0, 0], [4, 3, 1, 0, 1, 1], [6, 3, 1, 0, 1, 1], [5, 1, 3, 1, 0, 0], [7, 1, 3, 1, 0, 0], [4, 3, 2, 0, 1, 1], [5, 2, 3, 1, 0, 0], [6, 3, 2, 0, 1, 1], [7, 2, 3, 1, 0, 0], [4, 3, 3, 0, 1, 1], [7, 3, 3, 0, 1, 0], [6, 3, 3, 0, 1, 1], [5, 3, 3, 0, 1, 0], [4, 3, 4, 1, 0, 1], [6, 3, 4, 1, 0, 1], [5, 4, 3, 0, 1, 0], [7, 4, 3, 0, 1, 0], [6, 3, 5, 1, 0, 1], [4, 3, 5, 1, 0, 1], [7, 5, 3, 0, 1, 0], [5, 5, 3, 0, 1, 0], [5, 6, 3, 0, 1, 0], [7, 6, 3, 0, 1, 0], [4, 3, 6, 1, 0, 1], [6, 3, 6, 1, 0, 1]], [[1000000], [387098, 240843, 55274, 382891, 984681], [723334, 615187, 814999, 949897, 950884], [1000000, 1000000, 1000000, 1000000, 1000000], [1523706, 1880815, 107447, 532019, 713531], [5202873, 11862409, 317828361, 10973302, 240536], [9536651, 29446986, 95160888, 9140154, 124623], [19189115, 84015384, 14535738, 3980845, 230415], [30069844, 164788453, 17147737, 3864694, 297072], [6, 0, 0, 1, 0, 0, 0, 0, 0, 1, 6, 7, 8, 15, 16], [7, 0, 0, 1, 0, 0, 0, 0, 0, 6, 2, 0, 1, 0, 0], [8, 0, 0, 1, 0, 0, 0, 0, 0, 11, 11, 11, 11, 10, 10], [9, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 1, 2, 2, 2, 4]], [[1000000, 1000000000000000, 124703612, 30033992], [0, 0, 0, 0, 0, 0, 713052, 0, 0, 645247, 0, 274248, 1000000000000000, 229150, 1000000150023122], [1000000, 0, 0, 0, 0, 0, 950212, 0, 0, 286777, 0, 121888, 4694102758005712, 3732730, 4694105201801509], [7492970, 0, 15409742, 0, 0, 0, 471309, 0, 881895, 0, 0, 11348, 1531977445095294, 1781000, 1531978611105242], [0, 602604, 1324710, 0, 659183, 0, 0, 102785, 876962, 0, 469438, 0, 895097192341408, 1156610, 895097949566993], [0, 4389897, 10323204, 0, 27441366, 0, 0, 133013, 337549, 0, 931863, 0, 4009578778167968, 711500, 4009579243982723], [26316900, 0, 25186240, 0, 25581618, 0, 603357, 0, 556472, 0, 571226, 0]], [[47873112, 19771, 51850000000, 21413747, 2421, 7318513], [3, 3, 6545, 3900, 13179416], [1, 1, 113, 60, 3580], [2, 118, 1232, 551, 310843], [3, 1237, 6545, 3289, 8735322], [1, 2, 3, 5, 1, 64], [8, 195, 4, 18], [16, 3267, 6, 61]]], "X": {"training": 32, "withheld": 8, "policies": 22, "rule": "majority_tie_0", "best_reflex_disagreements": 8, "forecast": [1, 1, 0, 0, 0, 0, 1, 1], "actions": [0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 1, 1, 0, 1, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 1, 1, 0, 0, 0, 0, 1, 1], "correct_by_round": [2, 4, 4, 0, 0, 0, 2, 4, 4, 4]}, "XI": {"scale": 1000000, "planets": [[387098, 240843, 55274, 382891, 984681], [723334, 615187, 814999, 949897, 950884], [1000000, 1000000, 1000000, 1000000, 1000000], [1523706, 1880815, 107447, 532019, 713531], [5202873, 11862409, 317828361, 10973302, 240536], [9536651, 29446986, 95160888, 9140154, 124623], [19189115, 84015384, 14535738, 3980845, 230415], [30069844, 164788453, 17147737, 3864694, 297072]], "reference": 3, "links": [6, 7, 8, 9], "powers": [2, 3], "residuals": [1.2144058459062634e-05, -5.386320702682745e-06, 0.0, -2.6188379285807528e-05, -0.0008835431445544106, -0.00024397325255476332, -0.0010291937122209882, -0.0012425581147736953], "maximum_relative_error": 0.0012425581147736953}, "XII": {"site": [-0.5004150669264098, 0.4528298907511737, 0.1924642929305867], "orbit_epochs": 5.25000000098067, "elapsed_cycles": 654693963.122293, "fitted_ids": [1, 2, 3, 4], "holdout_id": 5, "references": [{"id": 1, "reference_period": 1.0, "pdot": 2.2915e-16, "predicted_period": 1.0000001500231217, "observed_period": 1.000000150023122, "clock_error_ticks": 0.35052655090638457, "predicted_direction": [0.7130527860095578, -0.6452475885103836, -0.27424673906090913], "chord_error": 1.4835170138507873e-06}, {"id": 2, "reference_period": 4.694102758005712, "pdot": 3.73273e-15, "predicted_period": 4.694105201801509, "observed_period": 4.694105201801509, "clock_error_ticks": 0.034523117454894094, "predicted_direction": [0.9502118052495642, -0.28677685091704, -0.12188750117411573], "chord_error": 4.7506401320050473e-07}, {"id": 3, "reference_period": 1.531977445095294, "pdot": 1.781e-15, "predicted_period": 1.5319786111052422, "observed_period": 1.531978611105242, "clock_error_ticks": 0.3208038962938208, "predicted_direction": [0.4713090098595314, 0.8818951392612797, -0.011348152825735093], "chord_error": 1.6172591903566715e-07}, {"id": 4, "reference_period": 0.895097192341408, "pdot": 1.15661e-15, "predicted_period": 0.8950979495669927, "observed_period": 0.895097949566993, "clock_error_ticks": 0.3131246521659764, "predicted_direction": [-0.1027845554892111, 0.8769619837843851, 0.4694390419957007], "chord_error": 1.0485028556540516e-06}, {"id": 5, "reference_period": 4.009578778167968, "pdot": 7.115e-16, "predicted_period": 4.0095792439827225, "observed_period": 4.009579243982723, "clock_error_ticks": 0.23848850521445622, "predicted_direction": [-0.1330131974158718, 0.3375488156399629, 0.9318628044799646], "chord_error": 2.5217414569408046e-07}], "target": [0.60335744937183, 0.5564720853128333, 0.571225530377544], "target_chord": 6.536236870326545e-07}, "XIII": {"diameter_over_wavelength": 2421.3417670433855, "reduced": [51850000000, 21413747], "echo_bits": 6545, "ranges": [[1, 1, 113, 60, 3580], [2, 118, 1232, 551, 310843], [3, 1237, 6545, 3289, 8735322]], "echo_modules": [1, 2, 3], "bind_fields": 5, "slot_min": 1, "slot_max": 64, "examples": [[8, 195, 4, 18], [16, 3267, 6, 61]]}, "basis_first": 0, "example_order": [[0, 0], [0, 1], [0, 2], [0, 3], [0, 4], [1, 0], [1, 1], [1, 2], [1, 3], [1, 4], [2, 0], [2, 1], [2, 2], [2, 3], [2, 4], [3, 0], [3, 1], [3, 2], [3, 3], [3, 4], [4, 0], [4, 1], [4, 2], [4, 3], [4, 4]], "integrity": {"modules": 13, "repeats": 3, "body_bits": 33256, "ones": 18531, "position_sum": 305330059}}}
+{"elapsed_ns": 27914764, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 25790482, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 26789805, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 27143915, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 26500631, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 24958856, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 2239975, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 2267350, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 26180828, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 28823541, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 2364421, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 25839063, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 25709632, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 1988044, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 27441861, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 1984953, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 27357131, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 25477711, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 2087903, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 27698962, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 27091915, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 28596831, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 26418234, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 25647909, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 29587233, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 28006545, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 25738437, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 26050627, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 26751779, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 27313541, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 1992891, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1891656, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 27011790, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 2048112, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 27029737, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 25605095, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 25929165, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 25749551, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 25767448, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 1955530, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 25649935, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 26176134, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 29471017, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 27166884, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 28706206, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 1963573, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 28352404, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 26975795, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 26699241, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 2121092, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 27211169, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 1918108, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 27313912, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 27631824, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 1900760, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 25193066, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 26225761, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 26295100, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 27911261, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 1869369, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 25432888, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 26333629, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 28358111, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 2067717, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 26077098, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 27077946, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 24990330, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 27387144, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 26304487, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 26559356, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 26368538, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 28494419, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 27472518, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 26519942, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 26060766, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 25263993, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 1971369, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1996611, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 25164552, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 25975816, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 27724017, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 17728311, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 16117626, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 13532618, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 16924937, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 15456835, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 15118466, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14114463, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 13730474, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13919041, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14185231, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13522556, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13680311, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14799186, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 13968626, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14505555, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 13723384, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 13931872, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 13858356, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 13471398, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 15191322, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14179857, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14502608, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14454983, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 15570107, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14614968, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 13917163, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14567678, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 13738855, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 1112025, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14325514, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 13732813, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14380616, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13701633, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 1222039, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13512530, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 1135123, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 16548456, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 1247444, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14908063, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 1158126, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1208465, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14469070, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14345347, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 15435292, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 13674039, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 14281132, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14746069, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14020531, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14392775, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 1262356, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14910724, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 15001977, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 13966512, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 17434973, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14073627, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 13442741, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 13923527, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 1154919, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1186810, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13934653, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14754655, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 13811121, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13837345, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 16351751, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 15136175, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14661467, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 13955705, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14967461, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13556078, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 13418612, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14062927, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14519999, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 13448241, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14083059, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 16170992, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14918987, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 13327389, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 1092187, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1183366, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13505833, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 15093347, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 13924175, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14417808, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 14994674, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 1497821, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14650179, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 16482380, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14868472, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 1292212, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 17220326, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 1231488, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14516943, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 15229622, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 15982232, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 15574305, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 15105963, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 15907005, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14257758, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 15100799, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 18312092, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14553789, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 21104081, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14635968, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 1311168, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 18136098, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 20337447, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 1420376, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 17320973, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14786427, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 18133160, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 15318864, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 17904783, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 17928834, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 16068705, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 2125074, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14267672, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 15386259, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 1248961, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 16484948, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14769391, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 16342067, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 19558845, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 1222657, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13675844, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 1175258, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 16938611, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 33586522, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14305065, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 15106060, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 1114412, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 3347473, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 18328723, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 1073143, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13511650, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14236325, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 1184072, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14925624, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 17670019, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14218445, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 1112509, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14960131, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 15325841, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14237608, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 1101532, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 16089103, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 1207510, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1431916, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 16171241, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 14257716, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14569761, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 13993151, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 15532982, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14175735, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 16326505, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 13847761, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 13846289, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 22237192, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 13802421, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14330243, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14347461, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 15727800, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 15549873, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14269197, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14110552, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 1229540, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1136936, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14003465, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 14489575, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 1068204, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14938158, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 15012110, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14834054, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14146377, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 1135748, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13683365, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14669121, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 13704317, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14716329, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 15322105, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 14054204, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 14236352, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 15830998, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 1213257, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1038225, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13990765, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 16522345, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 15824810, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 14364357, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 13176439, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 13744972, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14114848, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14958508, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 1211429, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 15074815, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 2322787, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14741416, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 13796239, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14547298, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14575962, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 15803131, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 15561465, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 17848039, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14182626, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 15228707, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 1085267, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1047632, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13211786, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13870042, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 15580078, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 14759525, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14378622, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 15007027, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 1293470, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13575220, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 14310136, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14217529, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14185813, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 13824638, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14311769, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14260008, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 1272373, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1398941, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13961671, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14276108, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14750847, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 1294954, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14778888, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 16185087, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 15254858, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 15395933, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14620707, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 13598114, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14990539, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 15239426, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 15368701, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14073451, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14475664, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 13856758, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 13277148, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14318657, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 17405120, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 15551671, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 15326004, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 15616493, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 1070216, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13953570, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 1019521, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13757282, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 1069075, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1197745, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 15115739, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 14994902, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 13987383, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 1269590, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13469103, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14735938, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 1148693, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13695455, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 1146299, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1007940, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14692935, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 14147064, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 14934822, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 14251180, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14397397, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 15294585, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 13646584, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 14665670, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 1348957, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 15065727, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14592386, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 13535064, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13683693, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14245980, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 1136655, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13906758, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14171656, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 15362831, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14777998, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13612046, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 13257345, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 13798140, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 15104912, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 15018523, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 14805413, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14811341, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 14315506, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 15234066, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 1214763, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1066367, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13557413, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 13766247, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 14982668, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 1347291, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 15497587, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 15050428, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14967068, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 15045843, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14596583, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 14251294, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 15032956, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14041798, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 14219435, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 13428620, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 13972196, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 15211220, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 14874955, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 15731207, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 15809295, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 15245140, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 13640067, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 13482066, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 16558640, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14112111, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 14890945, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14574975, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14266251, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 13213688, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13673936, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 15260335, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 13671196, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14039822, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 1568651, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 15159321, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 15833763, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 13925435, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 1106846, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13942173, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 16184324, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 13337674, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13823047, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 14104859, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13880966, "result": {"accepted": false, "stage": "XI", "reason": "Falsche Zuordnung zur Bezugswelt"}}
+{"elapsed_ns": 13571956, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 13048212, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 15089635, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14546155, "result": {"accepted": false, "stage": "XII", "reason": "Richtungswiderspruch"}}
+{"elapsed_ns": 15038753, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14799678, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 14051867, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 1324949, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 1190620, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 13354502, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 15523262, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 1154885, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 15802177, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 14980262, "result": {"accepted": false, "stage": "X", "reason": "Gedächtnis widerspricht der Vorgeschichte"}}
+{"elapsed_ns": 14190282, "result": {"accepted": false, "stage": "XII", "reason": "Epochenwiderspruch"}}
+{"elapsed_ns": 14361856, "result": {"accepted": false, "stage": "XIII", "reason": "Antwortschablone"}}
+{"elapsed_ns": 13877210, "result": {"accepted": false, "stage": "XI", "reason": "Kepler-Relation"}}
+{"elapsed_ns": 13499868, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}
+{"elapsed_ns": 1121735, "result": {"accepted": false, "stage": "copies", "reason": "Keine zulässige Wiederholung im Fehlerbudget"}}
+{"elapsed_ns": 14612506, "result": {"accepted": false, "stage": "XIII", "reason": "Unvollständiger Rückbezug"}}
+{"elapsed_ns": 14072144, "result": {"accepted": false, "stage": "X", "reason": "Statische Reflexregel genügt"}}

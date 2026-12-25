@@ -1,0 +1,7 @@
+{
+  "one_flip_per_trial": true,
+  "end_to_end_trials": 100296,
+  "identical_except_position": 100296,
+  "failed_indices_0_based": [],
+  "elapsed_s": 326.17393543499975
+}

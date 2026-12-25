@@ -1,0 +1,97 @@
+{
+  "01.bits": {
+    "label": "XIII_partial",
+    "sha256": "950ec0726b4f587092da75b9a3c7742ff2e554895752f69ae9833a392e636280",
+    "trial": 80
+  },
+  "02.bits": {
+    "label": "XIII_partial",
+    "sha256": "115bae120641f4c9e4a7b198d133575038c23bfd4fab0f858fd24bf0e32b7949",
+    "trial": 563
+  },
+  "03.bits": {
+    "label": "XII_clock",
+    "sha256": "eb56ba3dfb11cc9bd666526ddae011565cf592a0cb82b25d41ae81079761d83c",
+    "trial": 142
+  },
+  "04.bits": {
+    "label": "XII_direction",
+    "sha256": "71fbc4414edeb042e840241d6bd92ba1079a8527488c80374fba008fec6b2071",
+    "trial": 436
+  },
+  "05.bits": {
+    "label": "X_reflex",
+    "sha256": "a2639b24aa3ec218d77ec6bce238423aec5c48938d505358c770fc87db7ce448",
+    "trial": 602
+  },
+  "06.bits": {
+    "label": "XII_fifth",
+    "sha256": "1c869e343129182e2682bb52af4dc066e4f4c875eaaac817732ff0db9df9c0af",
+    "trial": 552
+  },
+  "07.bits": {
+    "label": "XII_fifth",
+    "sha256": "c7ddd6ea2fc0cd889cce1d746dcf2458f8cca4087fd2547f692a2bc4fe4b7bd7",
+    "trial": 226
+  },
+  "08.bits": {
+    "label": "XIII_template",
+    "sha256": "2a2e667074ecd7df575b4c33b108a9496f3ba90c6f417de2dcad680066e76924",
+    "trial": 560
+  },
+  "09.bits": {
+    "label": "X_memory",
+    "sha256": "d99aae855f2deefa0e58363602335ef4db050d33c3ace611381e7e52fb0752d3",
+    "trial": 513
+  },
+  "10.bits": {
+    "label": "XIII_template",
+    "sha256": "770807d155b5f243e3a32f8dd74cdf07473875fc009d760c846251d1985a09ec",
+    "trial": 681
+  },
+  "11.bits": {
+    "label": "XI_link",
+    "sha256": "899a3695764bdd5175b61a2e52f0a178508a53826a612c830e85dd92fcbaa94c",
+    "trial": 408
+  },
+  "12.bits": {
+    "label": "X_memory",
+    "sha256": "2e0c9a1c359f2d4176998d877e2cd77033e7861ebc3a817b01103f157abda6d2",
+    "trial": 503
+  },
+  "13.bits": {
+    "label": "XI_period",
+    "sha256": "6692bc136f02135fc7ba9bfa8f09570f2daf96cf6d6bd3a439214ab7d2296071",
+    "trial": 441
+  },
+  "14.bits": {
+    "label": "XI_period",
+    "sha256": "3aa0548fb3d050857233cbc9419dca4ddeb3c7e685545fefa633df2ca7050d81",
+    "trial": 250
+  },
+  "15.bits": {
+    "label": "X_reflex",
+    "sha256": "50756f6223ce877ad763f7f1ceca4ab4504ff5c8c555dd0ecdb164f8a4836eeb",
+    "trial": 701
+  },
+  "16.bits": {
+    "label": "reference",
+    "sha256": "37e02397bd5e2b25c5fab9d7bfd8058672decd49c2e1363893a7476350648152",
+    "trial": 334
+  },
+  "17.bits": {
+    "label": "XI_link",
+    "sha256": "2b6b5497c859549372c24ab4979447726724129639a132a2563f2d0ff725dfbb",
+    "trial": 318
+  },
+  "18.bits": {
+    "label": "XII_direction",
+    "sha256": "e353d07585a3cbbb33cc1205f2f833f5aaeb3826bde0a413b03fa2048f3354d0",
+    "trial": 692
+  },
+  "19.bits": {
+    "label": "XII_clock",
+    "sha256": "ed2ae568076fbcdb6951cb9c11ee9455d126f5d99e1406574bec2c2c6b197fc3",
+    "trial": 613
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "errors": [],
+  "exact": {
+    "checks": {
+      "agent": true,
+      "arithmetic": true,
+      "bit_exact": true,
+      "clean": true,
+      "complete": true,
+      "core": true,
+      "echo": true,
+      "epoch": true,
+      "history": true,
+      "isomers": true,
+      "location": true,
+      "measurements": true,
+      "old_body": true,
+      "outputs": true,
+      "planet": true,
+      "predicted_z": true,
+      "raster": true,
+      "tables": true
+    },
+    "correct": true,
+    "different_bits": 0,
+    "epoch_error": 9.806697676140175e-10,
+    "position_error": 1.4158791991924373e-06,
+    "sha256": "37e02397bd5e2b25c5fab9d7bfd8058672decd49c2e1363893a7476350648152"
+  },
+  "groups": {
+    "XIII_partial": {
+      "accepted": 0,
+      "median_ms": 15.258942,
+      "n": 80,
+      "reasons": {
+        "Unvollständiger Rückbezug": 80
+      },
+      "stages": {
+        "XIII": 80
+      }
+    },
+    "XIII_template": {
+      "accepted": 0,
+      "median_ms": 15.28035,
+      "n": 80,
+      "reasons": {
+        "Antwortschablone": 80
+      },
+      "stages": {
+        "XIII": 80
+      }
+    },
+    "XII_clock": {
+      "accepted": 0,
+      "median_ms": 14.7722665,
+      "n": 40,
+      "reasons": {
+        "Epochenwiderspruch": 40
+      },
+      "stages": {
+        "XII": 40
+      }
+    },
+    "XII_direction": {
+      "accepted": 0,
+      "median_ms": 15.1852705,
+      "n": 80,
+      "reasons": {
+        "Richtungswiderspruch": 80
+      },
+      "stages": {
+        "XII": 80
+      }
+    },
+    "XII_fifth": {
+      "accepted": 0,
+      "median_ms": 15.346916,
+      "n": 40,
+      "reasons": {
+        "Epochenwiderspruch": 40
+      },
+      "stages": {
+        "XII": 40
+      }
+    },
+    "XI_link": {
+      "accepted": 0,
+      "median_ms": 14.8493825,
+      "n": 80,
+      "reasons": {
+        "Falsche Zuordnung zur Bezugswelt": 80
+      },
+      "stages": {
+        "XI": 80
+      }
+    },
+    "XI_period": {
+      "accepted": 0,
+      "median_ms": 14.503259,
+      "n": 80,
+      "reasons": {
+        "Kepler-Relation": 80
+      },
+      "stages": {
+        "XI": 80
+      }
+    },
+    "X_memory": {
+      "accepted": 0,
+      "median_ms": 14.7276615,
+      "n": 80,
+      "reasons": {
+        "Gedächtnis widerspricht der Vorgeschichte": 80
+      },
+      "stages": {
+        "X": 80
+      }
+    },
+    "X_reflex": {
+      "accepted": 0,
+      "median_ms": 14.1661475,
+      "n": 80,
+      "reasons": {
+        "Statische Reflexregel genügt": 80
+      },
+      "stages": {
+        "X": 80
+      }
+    },
+    "global": {
+      "accepted": 0,
+      "median_ms": 1.273212,
+      "n": 64,
+      "reasons": {
+        "Keine zulässige Wiederholung im Fehlerbudget": 64
+      },
+      "stages": {
+        "copies": 64
+      }
+    },
+    "local64": {
+      "accepted": 0,
+      "median_ms": 1.2548985,
+      "n": 64,
+      "reasons": {
+        "Keine zulässige Wiederholung im Fehlerbudget": 64
+      },
+      "stages": {
+        "copies": 64
+      }
+    },
+    "reference": {
+      "accepted": 1,
+      "median_ms": 32.146283,
+      "n": 1,
+      "reasons": {
+        "": 1
+      },
+      "stages": {
+        "pass": 1
+      }
+    }
+  },
+  "passed": true,
+  "python": "3.12.16",
+  "trials": 769
+}

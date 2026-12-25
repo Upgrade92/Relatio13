@@ -1,0 +1,46 @@
+test_all_64_scan_and_channel_transforms (test_legacy.ProtocolTests.test_all_64_scan_and_channel_transforms) ... ok
+test_counting_by_explicit_cells (test_legacy.ProtocolTests.test_counting_by_explicit_cells) ... ok
+test_exact_reconstruction (test_legacy.ProtocolTests.test_exact_reconstruction) ... ok
+test_fec_end_to_end (test_legacy.ProtocolTests.test_fec_end_to_end) ... ok
+test_fec_exhaustive_front_end (test_legacy.ProtocolTests.test_fec_exhaustive_front_end) ... ok
+test_generalization (test_legacy.ProtocolTests.test_generalization) ... ok
+test_invalid_input (test_legacy.ProtocolTests.test_invalid_input) ... ok
+test_missing_extra_or_corrupt_boundaries (test_legacy.ProtocolTests.test_missing_extra_or_corrupt_boundaries) ... ok
+test_no_dictionary_or_hash_matching (test_legacy.ProtocolTests.test_no_dictionary_or_hash_matching) ... ok
+test_old_ambiguity_and_missing_anchor (test_legacy.ProtocolTests.test_old_ambiguity_and_missing_anchor) ... ok
+test_original_streams (test_legacy.ProtocolTests.test_original_streams) ... ok
+test_permuted_columns (test_legacy.ProtocolTests.test_permuted_columns) ... ok
+test_wrong_semantics_with_recomputed_trailer (test_legacy.ProtocolTests.test_wrong_semantics_with_recomputed_trailer) ... ok
+test_all_directions_times_and_holdout (test_release.Release.test_all_directions_times_and_holdout) ... ok
+test_all_three_profiles (test_release.Release.test_all_three_profiles) ... ok
+test_blind_records_and_challenge (test_release.Release.test_blind_records_and_challenge) ... ok
+test_every_static_rule (test_release.Release.test_every_static_rule) ... ok
+test_invalid_resealed_reply (test_release.Release.test_invalid_resealed_reply) ... ok
+test_kepler_mass_and_associations (test_release.Release.test_kepler_mass_and_associations) ... ok
+test_memory_and_true_holdout (test_release.Release.test_memory_and_true_holdout) ... ok
+test_references_and_sender (test_release.Release.test_references_and_sender) ... ok
+test_reply_limits_and_binding (test_release.Release.test_reply_limits_and_binding) ... ok
+test_rotating_holdout_and_degeneracy (test_release.Release.test_rotating_holdout_and_degeneracy) ... ok
+test_sampled_channel_and_fail_closed (test_release.Release.test_sampled_channel_and_fail_closed) ... ok
+test_scan_order_and_polarity (test_release.Release.test_scan_order_and_polarity) ... ok
+test_site_epochs_and_new_positive_examples (test_release.Release.test_site_epochs_and_new_positive_examples) ... ok
+test_ambiguous_code_or_reversed_markers (test_rev02.NewProfile.test_ambiguous_code_or_reversed_markers) ... ok
+test_channel_outside_guarantee (test_rev02.NewProfile.test_channel_outside_guarantee) ... ok
+test_composition_and_spread (test_rev02.NewProfile.test_composition_and_spread) ... ok
+test_fresh_valid_codes (test_rev02.NewProfile.test_fresh_valid_codes) ... ok
+test_full_lineage_and_conservation (test_rev02.NewProfile.test_full_lineage_and_conservation) ... ok
+test_graph_renumbering (test_rev02.NewProfile.test_graph_renumbering) ... ok
+test_graph_replacement (test_rev02.NewProfile.test_graph_replacement) ... ok
+test_lineage_labels_can_change_but_must_be_unique (test_rev02.NewProfile.test_lineage_labels_can_change_but_must_be_unique) ... ok
+test_mirrors_and_nonstandard_pulses (test_rev02.NewProfile.test_mirrors_and_nonstandard_pulses) ... ok
+test_one_shift_or_reversal_on_each_sequence (test_rev02.NewProfile.test_one_shift_or_reversal_on_each_sequence) ... ok
+test_passive_states_pass_balance_only (test_rev02.NewProfile.test_passive_states_pass_balance_only) ... ok
+test_positive_row_reordering (test_rev02.NewProfile.test_positive_row_reordering) ... ok
+test_spectrum_period_and_domain (test_rev02.NewProfile.test_spectrum_period_and_domain) ... ok
+test_unlabeled_prediction (test_rev02.NewProfile.test_unlabeled_prediction) ... ok
+test_wire_and_legacy_prefix (test_rev02.NewProfile.test_wire_and_legacy_prefix) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 16.067s
+
+OK

@@ -1,0 +1,20 @@
+{
+  "accepted": true,
+  "signature": "001011011001",
+  "corrected_indices": [],
+  "echo_bits": 6545,
+  "request_fields": [
+    13,
+    3,
+    33256,
+    18531,
+    305330059
+  ],
+  "reply_fields": [
+    4,
+    3,
+    6756,
+    4021,
+    13984514
+  ]
+}
